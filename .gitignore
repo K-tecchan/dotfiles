@@ -3,3 +3,9 @@
 
 # gh
 .config/gh/hosts.yml
+
+# claude
+.claude/*
+!.claude/skills/
+!.claude/settings.json
+!.claude/statusline.sh
