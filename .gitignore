@@ -1,8 +1,6 @@
-# wsl
-.config/wslu/*
-
-# gh
-.config/gh/hosts.yml
+# .config
+.config
+!.config/zabrze
 
 # claude
 .claude/*
