@@ -1,6 +1,7 @@
 contexts:
-  - &git ^git\s
-  - &gh ^gh\s
+  - &git_command ^git\s
+  - &gh_command ^gh\s
+  - &gh_pr_subcommand ^gh\spr\s
 
 abbrevs:
   ##############################
@@ -14,155 +15,161 @@ abbrevs:
     abbr: a
     snippet: add .
     global: true
-    context: *git
+    context: *git_command
 
   - name: branch
     abbr: b
     snippet: branch
     global: true
-    context: *git
+    context: *git_command
 
   - name: branch rename
     abbr: bm
     snippet: branch -m
     global: true
-    context: *git
+    context: *git_command
 
   - name: commit
     abbr: c
     snippet: commit
     global: true
-    context: *git
+    context: *git_command
 
   - name: commit with message
     abbr: cm
     snippet: commit -m '{}'
     global: true
-    context: *git
+    context: *git_command
 
   - name: commit allow empty
     abbr: cae
     snippet: commit --allow-empty -m '{}'
     global: true
-    context: *git
+    context: *git_command
 
   - name: commit amend no edit
     abbr: can
     snippet: commit --amend --no-edit
     global: true
-    context: *git
+    context: *git_command
 
   - name: fetch
     abbr: f
     snippet: fetch
     global: true
-    context: *git
+    context: *git_command
 
   - name: log
     abbr: l
     snippet: log
     global: true
-    context: *git
+    context: *git_command
 
   - name: log oneline
     abbr: lo
     snippet: log --oneline -n 10
     global: true
-    context: *git
+    context: *git_command
 
   - name: pull
     abbr: pl
     snippet: pull origin
     global: true
-    context: *git
+    context: *git_command
 
   - name: push
     abbr: ph
     snippet: push origin HEAD
     global: true
-    context: *git
+    context: *git_command
 
   - name: reset soft
     abbr: rs
     snippet: reset --soft
     global: true
-    context: *git
+    context: *git_command
 
   - name: rebase continue
-    abbr: rec
+    abbr: rbc
     snippet: rebase --continue
     global: true
-    context: *git
+    context: *git_command
 
   - name: rebase interactive
-    abbr: rei
+    abbr: rbi
     snippet: rebase -i
     global: true
-    context: *git
+    context: *git_command
 
   - name: revert merge commit
     abbr: rvm
     snippet: revert -m 1
     global: true
-    context: *git
+    context: *git_command
 
   - name: switch
     abbr: s
     snippet: switch
     global: true
-    context: *git
+    context: *git_command
 
   - name: switch to new branch
     abbr: sc
     snippet: switch -c
     global: true
-    context: *git
+    context: *git_command
 
   - name: stash pop
     abbr: stp
     snippet: stash pop
     global: true
-    context: *git
+    context: *git_command
 
   - name: stash with message
     abbr: sts
     snippet: stash save -u '{}'
     global: true
-    context: *git
+    context: *git_command
 
   ##############################
-  #####         gh         #####
+  #####        gh          #####
   ##############################
+  - name: auth login
+    abbr: au
+    snippet: auth login -p ssh
+    global: true
+    context: *gh_command
+
   - name: browse
     abbr: b
     snippet: browse
     global: true
-    context: *gh
+    context: *gh_command
 
   - name: switch to PR
-    abbr: pch
-    snippet: pr checkout
+    abbr: ch
+    snippet: checkout
     global: true
-    context: *gh
+    context: *gh_pr_subcommand
 
   - name: create PR on web
-    abbr: pcr
-    snippet: pr create --head --web
+    abbr: cr
+    snippet: create --web
     global: true
-    context: *gh
+    context: *gh_pr_subcommand
 
   ##############################
   #####        util        #####
   ##############################
   - name: branch name
-    abbr: _b
+    abbr: B
     snippet: $(git symbolic-ref --short HEAD)
     global: true
-    context: *git
+    context: *git_command
     evaluate: true
 
   - name: HEAD
     abbr: H
-    snippet: HEAD
+    snippet: HEAD{}
     global: true
-    context: *git
+    context: *git_command

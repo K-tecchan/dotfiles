@@ -1,0 +1,5 @@
+# wsl
+.config/wslu/*
+
+# gh
+.config/gh/hosts.yml

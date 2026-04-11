@@ -6,8 +6,7 @@ abbrevs:
 
   - name: ghq cd
     abbr: gd
-    snippet: cd "$(ghq root)/$(ghq list -p | fzf -1 +m)"
-    evaluate: true
+    snippet: cd "$(ghq list -p | fzf -1 +m)"
 
   - name: help
     abbr: hh
