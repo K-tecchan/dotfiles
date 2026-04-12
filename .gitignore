@@ -1,8 +1,8 @@
 # .config
-.config
-!.config/zabrze
+.config/*
+!.config/zabrze/
 
-# claude
+# .claude
 .claude/*
 !.claude/skills/
 !.claude/settings.json
