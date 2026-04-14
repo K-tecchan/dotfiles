@@ -2,7 +2,6 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "allow": [
-      // git
       "Bash(git log *)",
       "Bash(git diff *)",
       "Bash(git status *)",
@@ -10,12 +9,10 @@
       "Bash(git blame *)",
       "Bash(git branch *)",
 
-      // gh
       "Bash(gh run list *)",
       "Bash(gh run view *)",
       "Bash(gh search *)",
 
-      // common
       "Bash(cat *)",
       "Bash(find *)",
       "Bash(head *)",
@@ -26,10 +23,8 @@
       "Read(~/.zshrc)"
     ],
     "deny": [
-      // git
       "Bash(git push *)",
 
-      // env
       "Read(./.env)",
       "Read(./.env.*)",
       "Bash(cat .env*)",
@@ -37,16 +32,13 @@
       "Bash(tail .env*)",
       "Bash(rg * .env*)",
 
-      // secrets
       "Read(./secrets/**)",
       "Bash(cat secrets/**)",
 
-      // .ssh
       "Read(~/.ssh/*)",
       "Bash(cat ~/.ssh/*)",
 
-      // common
-      "Bash(curl *)",
+      "Bash(curl *)"
     ]
   },
   "env": {},
