@@ -23,7 +23,7 @@ abbrevs:
     global: true
     context: *git_command
 
-  - name: branch rename
+  - name: rename branch
     abbr: bm
     snippet: branch -m
     global: true
@@ -131,6 +131,12 @@ abbrevs:
     global: true
     context: *git_command
 
+  - name: no verify
+    abbr: nv
+    snippet: --no-verify
+    global: true
+    context: *git_command
+
   ##############################
   #####        gh          #####
   ##############################
@@ -145,6 +151,10 @@ abbrevs:
     snippet: browse
     global: true
     context: *gh_command
+
+  - name: gh pr
+    abbr: gpr
+    snippet: gh pr
 
   - name: switch to PR
     abbr: ch
