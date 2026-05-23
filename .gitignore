@@ -1,9 +1,17 @@
 # .config
 .config/*
-!.config/zabrze/
+
+# gh
+!.config/gh/
+.config/gh/*
+!.config/gh/config.yml
+!.config/gh/extensions.txt
 
 # .claude
 .claude/*
 !.claude/skills/
 !.claude/settings.json
 !.claude/statusline.sh
+
+# zabrze
+!.config/zabrze/
