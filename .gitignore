@@ -16,3 +16,6 @@
 
 # zabrze
 !.config/zabrze/
+
+# starship
+!.config/starship.toml
