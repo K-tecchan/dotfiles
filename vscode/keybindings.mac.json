@@ -1,0 +1,20 @@
+// Place your key bindings in this file to override the defaults
+// https://code.visualstudio.com/api/references/when-clause-contexts
+[
+    {
+        "key": "cmd+shift+n",
+        "command": "explorer.newFolder"
+    },
+    {
+        "key": "cmd+n",
+        "command": "explorer.newFile"
+    },
+    {
+        "key": "shift+enter",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u001b\r"
+        },
+        "when": "terminalFocus"
+    }
+]

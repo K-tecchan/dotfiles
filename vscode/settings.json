@@ -1,0 +1,80 @@
+{
+    // editor
+    "editor.fontFamily": "\"HackGen Console NF\"",
+    "editor.fontSize": 16,
+    "editor.formatOnSave": true,
+    "editor.renderWhitespace": "boundary",
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.linkedEditing": true,
+    "diffEditor.wordWrap": "on",
+    // files
+    "files.autoSave": "afterDelay",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.exclude": {
+        "**/.git": false,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true
+    },
+    // terminal
+    "terminal.explorerKind": "external",
+    "terminal.external.osxExec": "Ghostty.app",
+    "terminal.integrated.defaultProfile.osx": "zsh",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.initialHint": false,
+    // workbench
+    "workbench.colorTheme": "Dark Modern",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.startupEditor": "none",
+    "workbench.editor.enablePreview": false,
+    "workbench.tree.indent": 16,
+    "workbench.tree.renderIndentGuides": "always",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.experimental.modernUI": false,
+    "workbench.colorCustomizations": {
+        "editorIndentGuide.background1": "#ff0000",
+        "editorIndentGuide.background2": "#ff7f00",
+        "editorIndentGuide.background3": "#ffff00",
+        "editorIndentGuide.background4": "#00ff00",
+        "editorIndentGuide.background5": "#0000ff",
+        "editorIndentGuide.background6": "#4b0082",
+        "editorIndentGuide.activeBackground1": "#fff",
+        "editorIndentGuide.activeBackground2": "#fff",
+        "editorIndentGuide.activeBackground3": "#fff",
+        "editorIndentGuide.activeBackground4": "#fff",
+        "editorIndentGuide.activeBackground5": "#fff",
+        "editorIndentGuide.activeBackground6": "#fff"
+    },
+    // git
+    "git.blame.editorDecoration.enabled": true,
+    "git.blame.statusBarItem.enabled": true,
+    "git.blame.editorDecoration.template": "${authorName}, ${authorDateAgo} • ${subject}",
+    "git.blame.ignoreWhitespace": true,
+    "scm.graph.pageSize": 100,
+    // lang
+    "[javascript][javascriptreact]": {
+        "editor.tabSize": 2
+    },
+    "[typescript][typescriptreact]": {
+        "editor.tabSize": 2
+    },
+    "[html][css]": {
+        "editor.tabSize": 2
+    },
+    "[json][jsonc]": {
+        "editor.tabSize": 2
+    },
+    "[rust]": {
+        "editor.tabSize": 4
+    },
+    "[go]": {
+        "editor.insertSpaces": false
+    },
+    /////////////////////////////////////
+    //   disable built-in AI feature   //
+    /////////////////////////////////////
+    "chat.disableAIFeatures": true,
+}
