@@ -1,2 +1,5 @@
+esbenp.prettier-vscode
+golang.go
 pkief.material-icon-theme
+redhat.vscode-yaml
 rust-lang.rust-analyzer
