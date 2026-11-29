@@ -1,0 +1,84 @@
+contexts:
+  - &gh_command ^gh\s
+  - &auth_subcommand ^gh\sauth\s
+  - &pr_subcommand ^gh\spr\s
+  - &repo_subcommand ^gh\srepo\s
+
+abbrevs:
+  ##############################
+  #####        auth        #####
+  ##############################
+  - name: auth
+    abbr: a
+    snippet: auth
+    global: true
+    context: *gh_command
+
+  - name: login
+    abbr: l
+    snippet: login -p ssh
+    global: true
+    context: *auth_subcommand
+
+  - name: status
+    abbr: s
+    snippet: status --json hosts
+    global: true
+    context: *auth_subcommand
+
+  ##############################
+  #####       browse       #####
+  ##############################
+  - name: browse
+    abbr: b
+    snippet: browse
+    global: true
+    context: *gh_command
+
+  ##############################
+  #####         pr         #####
+  ##############################
+  - name: pr
+    abbr: p
+    snippet: pr
+    global: true
+    context: *gh_command
+
+  - name: switch to PR
+    abbr: ch
+    snippet: checkout
+    global: true
+    context: *pr_subcommand
+
+  - name: create PR on the web
+    abbr: cr
+    snippet: create --web
+    global: true
+    context: *pr_subcommand
+
+  ##############################
+  #####        repo        #####
+  ##############################
+  - name: repo
+    abbr: r
+    snippet: repo
+    global: true
+    context: *gh_command
+
+  - name: create remote repo from current repo
+    abbr: cr
+    snippet: create --source=. --public --push
+    global: true
+    context: *repo_subcommand
+
+  - name: sync
+    abbr: s
+    snippet: sync
+    global: true
+    context: *repo_subcommand
+
+  - name: sync fork & local
+    abbr: sfl
+    snippet: sync $(gh repo view --json nameWithOwner -q .nameWithOwner) && gh repo sync
+    global: true
+    context: *repo_subcommand

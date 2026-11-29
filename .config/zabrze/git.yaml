@@ -1,7 +1,7 @@
 contexts:
   - &git_command ^git\s
-  - &gh_command ^gh\s
-  - &gh_pr_subcommand ^gh\spr\s
+  - &reset_subcommand ^git\sreset\s
+  - &restore_subcommand ^git\srestore\s
 
 abbrevs:
   ##############################
@@ -83,11 +83,35 @@ abbrevs:
     global: true
     context: *git_command
 
-  - name: reset soft
-    abbr: rs
-    snippet: reset --soft
+  ##############################
+  #####       reset        #####
+  ##############################
+  - name: reset
+    abbr: rst
+    snippet: reset
     global: true
     context: *git_command
+
+  - name: reset soft
+    abbr: s
+    snippet: --soft
+    global: true
+    context: *reset_subcommand
+
+  ##############################
+  #####      restore       #####
+  ##############################
+  - name: restore
+    abbr: re
+    snippet: restore .
+    global: true
+    context: *git_command
+
+  - name: restore staged
+    abbr: st
+    snippet: --staged
+    global: true
+    context: *restore_subcommand
 
   - name: rebase continue
     abbr: rbc
@@ -131,42 +155,32 @@ abbrevs:
     global: true
     context: *git_command
 
+  ##############################
+  #####        tag         #####
+  ##############################
+  - name: tag
+    abbr: t
+    snippet: tag
+    global: true
+    context: *git_command
+
+  - name: annotated tag
+    abbr: ta
+    snippet: tag -a {} -m ''
+    global: true
+    context: *git_command
+
+  - name: signed tag
+    abbr: ts
+    snippet: tag -s {} -m ''
+    global: true
+    context: *git_command
+
   - name: no verify
     abbr: nv
     snippet: --no-verify
     global: true
     context: *git_command
-
-  ##############################
-  #####        gh          #####
-  ##############################
-  - name: auth login
-    abbr: au
-    snippet: auth login -p ssh
-    global: true
-    context: *gh_command
-
-  - name: browse
-    abbr: b
-    snippet: browse
-    global: true
-    context: *gh_command
-
-  - name: gh pr
-    abbr: gpr
-    snippet: gh pr
-
-  - name: switch to PR
-    abbr: ch
-    snippet: checkout
-    global: true
-    context: *gh_pr_subcommand
-
-  - name: create PR on web
-    abbr: cr
-    snippet: create --web
-    global: true
-    context: *gh_pr_subcommand
 
   ##############################
   #####        util        #####

@@ -4,9 +4,9 @@ abbrevs:
     snippet: "| fzf -1 +m"
     global: true
 
-  - name: ghq cd
+  - name: move to project
     abbr: gd
-    snippet: cd "$(ghq list -p | fzf -1 +m)"
+    snippet: cd "$(gh orz list --full-path | fzf -1 +m)"
 
   - name: help
     abbr: hh

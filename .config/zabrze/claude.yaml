@@ -1,0 +1,13 @@
+contexts:
+  - &claude_command ^claude\s
+
+abbrevs:
+  - name: claude
+    abbr: c
+    snippet: claude
+
+  - name: doctor
+    abbr: d
+    snippet: doctor
+    global: true
+    context: *claude_command
