@@ -20,6 +20,10 @@
     "files.trimFinalNewlines": true,
     "files.trimTrailingWhitespace": true,
     "files.insertFinalNewline": true,
+    "files.associations": {
+        "**/dotfiles/vscode/keybindings.*.json": "jsonc",
+        "**/dotfiles/vscode/settings.json": "jsonc"
+    },
     "files.exclude": {
         "**/.git": false,
         "**/.DS_Store": true,
@@ -56,6 +60,9 @@
     "workbench.tree.renderIndentGuides": "always",
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "workbench.experimental.modernUI": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.browser.openLocalhostLinks": false,
+    "workbench.browser.showInTitleBar": false,
     "workbench.colorCustomizations": {
         "editorIndentGuide.background1": "#ff0000",
         "editorIndentGuide.background2": "#ff7f00",
