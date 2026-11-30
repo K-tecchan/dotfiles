@@ -1,6 +1,9 @@
 // Place your key bindings in this file to override the defaults
 // https://code.visualstudio.com/api/references/when-clause-contexts
 [
+    ////////////////////////
+    //      explorer      //
+    ////////////////////////
     {
         "key": "cmd+shift+n",
         "command": "explorer.newFolder"
@@ -9,14 +12,26 @@
         "key": "cmd+n",
         "command": "explorer.newFile"
     },
+    ////////////////////////
+    //      terminal      //
+    ////////////////////////
     {
-        "key": "shift+enter",
-        "command": "workbench.action.terminal.sendSequence",
-        "args": {
-            "text": "\u001b\r"
-        },
+        "key": "cmd+t",
+        "command": "workbench.action.terminal.new",
         "when": "terminalFocus"
     },
+    {
+        "key": "ctrl+shift+`",
+        "command": "-workbench.action.terminal.new"
+    },
+    {
+        "key": "cmd+w",
+        "command": "workbench.action.terminal.kill",
+        "when": "terminalFocus"
+    },
+    ////////////////////////
+    //        scm         //
+    ////////////////////////
     {
         "key": "shift+cmd+g",
         "command": "workbench.view.scm",
