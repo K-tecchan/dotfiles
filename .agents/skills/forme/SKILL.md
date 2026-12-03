@@ -50,7 +50,7 @@ Order the prerequisites by "the order in which they are easiest to learn".
 
 ### 5. Write FORME.md
 
-Follow the template below. Write it in Japanese (translate the headings as well). Sections that don't apply may be removed. Clearly mark anything based on guesswork as "guess".
+Follow the template below. Write it in English. Sections that don't apply may be removed. Clearly mark anything based on guesswork as "guess".
 
 ````markdown
 # FORME: <repository name>
