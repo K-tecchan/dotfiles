@@ -1,11 +1,11 @@
 ---
 name: forme
-description: Generate FORME.md, a personal reading guide for any repository (open source, company-internal, private, or personal), at the repository root. It summarizes the repository layout, prerequisite knowledge, and related terminology with reference links. Use when the user says things like "I want to read this repo", "give me the big picture of this codebase", "help me onboard to this project", "make a FORME.md", or invokes /forme.
+description: Generate __FORME/FORME.md, a personal reading guide for any repository (open source, company-internal, private, or personal), under the repository root. It summarizes the repository layout, prerequisite knowledge, and related terminology with reference links. Use when the user says things like "I want to read this repo", "give me the big picture of this codebase", "help me onboard to this project", "make a FORME.md", or invokes /forme.
 argument-hint: "[path to repository (defaults to the current directory)]"
 ---
 # Generate FORME.md
 
-For a repository being read for the first time — open source, company-internal, private, or personal — create a personal reading guide `FORME.md` at the repository root.
+For a repository being read for the first time — open source, company-internal, private, or personal — create a personal reading guide `__FORME/FORME.md` under the repository root.
 The reader is "an engineer reading this repository for the first time". Write "what you want in your head before you start reading the code" — do not just paraphrase the README.
 
 ## Steps
@@ -13,8 +13,8 @@ The reader is "an engineer reading this repository for the first time". Write "w
 ### 1. Decide the target
 
 - If a path is passed as an argument, use it; otherwise use the current directory.
-- Find the repository root with `git rev-parse --show-toplevel` and place `FORME.md` there.
-- If `FORME.md` already exists, ask the user whether to overwrite it or update it.
+- Find the repository root with `git rev-parse --show-toplevel`, create the `__FORME/` folder there, and place `FORME.md` inside it.
+- If `__FORME/FORME.md` already exists, ask the user whether to overwrite it or update it.
 
 ### 2. Survey the repository
 
@@ -46,7 +46,7 @@ Order the prerequisites by "the order in which they are easiest to learn".
 - Priority: documents inside the repository > links the repository itself points to (internal wikis, design docs, issue trackers, related repositories) > official documentation and specifications (RFCs, official sites of languages and frameworks) > well-regarded explanations (MDN, Wikipedia, the authors' blog posts or talks)
 - **Never guess URLs.** If WebFetch or WebSearch is available, include only links you have confirmed exist and match the content. Omit links you could not verify, or mark them "(unverified)".
 - For private or internal repositories, never send code, internal names, or other repository contents to external search; search only for public, general terms (language features, libraries, specifications). Internal links found in the repository can be listed as-is without fetching; mark them "(internal, unverified)".
-- Link to files inside the repository with relative paths (e.g. `[docs/design.md](docs/design.md)`).
+- Link to files inside the repository with paths relative to `__FORME/` (e.g. `[docs/design.md](../docs/design.md)`).
 
 ### 5. Write FORME.md
 
@@ -107,6 +107,6 @@ Knowledge needed to understand the repository, in the order to learn it.
 
 ### 6. Clean up
 
-- `FORME.md` is a personal file, so append `FORME.md` to `.git/info/exclude` to keep it out of git (do nothing if it is already there). Do not edit `.gitignore`.
+- `__FORME/` is a personal folder, so append `__FORME/` to `.git/info/exclude` to keep it out of git (do nothing if it is already there). Do not edit `.gitignore`.
 - Do not commit.
 - Finally, tell the user the path of the generated file and only 2–3 notable prerequisites or terms. Do not paste the full content into the chat.
