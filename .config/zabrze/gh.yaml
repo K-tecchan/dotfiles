@@ -82,3 +82,18 @@ abbrevs:
     snippet: sync $(gh repo view --json nameWithOwner -q .nameWithOwner) && gh repo sync
     global: true
     context: *repo_subcommand
+
+  ##############################
+  #####       stack        #####
+  ##############################
+  - name: stack
+    abbr: s
+    snippet: stack
+    global: true
+    context: *gh_command
+
+  - name: stack view
+    abbr: sv
+    snippet: stack view
+    global: true
+    context: *gh_command

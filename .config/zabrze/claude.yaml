@@ -11,3 +11,9 @@ abbrevs:
     snippet: doctor
     global: true
     context: *claude_command
+
+  - name: plugin
+    abbr: p
+    snippet: plugin
+    global: true
+    context: *claude_command

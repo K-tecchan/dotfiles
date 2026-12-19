@@ -1,0 +1,13 @@
+contexts:
+  - &docker_command ^docker\s
+
+abbrevs:
+  - name: docker
+    abbr: d
+    snippet: docker
+
+  - name: docker compose
+    abbr: c
+    snippet: compose
+    global: true
+    context: *docker_command

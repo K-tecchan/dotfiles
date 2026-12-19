@@ -8,6 +8,10 @@ abbrevs:
     abbr: gd
     snippet: cd "$(gh orz list --full-path | fzf -1 +m)"
 
+  - name: pretty json
+    abbr: pj
+    snippet: echo '{}' | jq .
+
   - name: help
     abbr: hh
     snippet: --help
